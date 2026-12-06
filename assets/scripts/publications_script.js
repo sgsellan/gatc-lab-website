@@ -8,7 +8,8 @@
   /ningna\s*wang/i,
   /xiana\s*carrera/i,
   /daria\s*nogina/i,
-  /hyunwoo\s*kim/i
+  /hyunwoo\s*kim/i,
+  /beatrice\s*stotz/i
 ]; // bold these names if found
 
   function formatAuthors(authors) {
@@ -23,6 +24,7 @@
     const map = [
       ['project', 'Project Page'],
       ['pdf', 'PDF'],
+      ['arxiv', 'arXiv'],
       ['code', 'Code'],
       ['video', 'Video'],
       ['data', 'Data'],
@@ -35,7 +37,9 @@
   }
 
   function card(pub) {
-    const imgSrc = pub.image || 'assets/img/paper-placeholder.jpg';
+    const media = pub.image
+      ? `<img src="${pub.image}" alt="${pub.title || 'Untitled'} image" />`
+      : `<div class="pub-noimg">No image</div>`;
     const title = pub.title || 'Untitled';
     const year = pub.year ? ` (${pub.year})` : '';
     const venue = pub.venue ? `<div class="venue">${pub.venue}</div>` : '';
@@ -46,11 +50,11 @@
     return `
       <article class="pub-card">
         <div class="pub-media">
-          <img src="${imgSrc}" alt="${title} image" />
+          ${media}
         </div>
         <div class="pub-body">
           <h4>${title}</h4>
-          <div class="authors">${authors}</div>
+          <div class="authors">${authors}${pub.author_note ? ` (${pub.author_note})` : ''}</div>
           ${venue}
           ${summary}
           <div class="links">${links}</div>
@@ -74,7 +78,7 @@
   }
 
   // Load JSON
-  fetch('data/publications.json?v=20260508', { cache: 'no-store' })
+  fetch('data/publications.json?v=20261206', { cache: 'no-store' })
     .then(r => {
       if (!r.ok) throw new Error(`Failed to load publications.json (${r.status})`);
       return r.json();

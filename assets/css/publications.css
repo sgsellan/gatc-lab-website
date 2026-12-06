@@ -50,3 +50,10 @@
   color: white;
   transform: translateY(-2px);
 }
+
+/* Shown when a publication has no thumbnail image */
+.pub-noimg {
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 16 / 9; border-radius: 10px; border: 1px dashed #cbd5e1;
+  background: #f8fafc; color: var(--muted); font-size: 13px;
+}

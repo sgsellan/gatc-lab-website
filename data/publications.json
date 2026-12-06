@@ -1,5 +1,33 @@
 [
   {
+    "title": "Refining and Repairing Signed Distance Data With Global Consistency",
+    "year": 2026,
+    "authors": ["Letao Chen", "Sanju Mupparaju", "Christopher Batty", "Silvia Sellán*", "Oded Stein*"],
+    "venue": "ACM Transactions on Graphics",
+    "summary": "",
+    "image": "assets/img/paper-thumbnails/consistent-sdf-interpolation.jpg",
+    "links": { "arxiv": "https://arxiv.org/abs/2605.01919" },
+    "author_note": "*joint last authors"
+  },
+  {
+    "title": "MeshOn: Intersection-Free Mesh-to-Mesh Composition",
+    "year": 2027,
+    "authors": ["Hyunwoo Kim", "Itai Lang", "Hadar Averbuch-Elor", "Silvia Sellán", "Rana Hanocka"],
+    "venue": "3DV 2027",
+    "summary": "",
+    "image": "assets/img/paper-thumbnails/meshon.jpg",
+    "links": { "project": "https://threedle.github.io/MeshOn/", "arxiv": "https://arxiv.org/abs/2604.08799" }
+  },
+  {
+    "title": "SDF-Based Separation Constraints for Feature-Mapping Topology Optimization",
+    "year": 2026,
+    "authors": ["Eva Kato", "Ningna Wang", "Silvia Sellán", "Shane Scott"],
+    "venue": "ACM Symposium on Computational Fabrication (SCF) 2026, Poster",
+    "summary": "",
+    "image": "assets/img/paper-thumbnails/sdf-separation-constraints.jpg",
+    "links": { "pdf": "assets/pdf/sdf-separation-constraints/sdf-separation-constraints.pdf" }
+  },
+  {
     "title": "Tube Maps: Fast SPH Boundary Handling in Tubular Coordinates",
     "year": 2026,
     "authors": ["Daria Nogina", "Silvia Sellán"],
@@ -15,7 +43,7 @@
     "venue": "SIGGRAPH 2026",
     "summary": "",
     "image": "assets/img/paper-thumbnails/dual-contouring-of-signed-distance-data.jpg",
-    "links": { "project": "projects/dual-contouring-of-signed-distance-data.html", "pdf": "assets/pdf/dcsdd/dcsdd.pdf", "code": "https://github.com/xianacarrera/dual-contouring-of-signed-distance-data"}
+    "links": { "project": "projects/dual-contouring-of-signed-distance-data.html", "pdf": "assets/pdf/dcsdd/dcsdd.pdf", "code": "https://github.com/xianacarrera/dual-contouring-of-signed-distance-data" }
   },
   {
     "title": "A Bayesian Approach for Task-Specific Next-Best-View Selection with Uncertain Geometry",
@@ -25,5 +53,32 @@
     "summary": "",
     "image": "assets/img/paper-thumbnails/bayesian-next-best-view.jpg",
     "links": { "project": "https://jingsenzhu.github.io/bayesian-nbv-page/", "pdf": "assets/pdf/bayesian-next-best-view/bayesian-next-best-view.pdf", "code": "https://github.com/jingsenzhu/BayesianNBV/", "video": "" }
+  },
+  {
+    "title": "PointGrade: Geometric Priors for Grading MoonBoard Problems",
+    "year": 2026,
+    "authors": ["Beatrice Stotz", "Ningna Wang", "Daria Nogina", "Caroline Zhang", "Jiyang Yin", "Amy Huang", "Ben Yang", "Jace Li", "Joel Salzman", "Steven Feiner", "Silvia Sellán"],
+    "venue": "Preprint",
+    "summary": "",
+    "image": "assets/img/paper-thumbnails/pointgrade.jpg",
+    "links": { "arxiv": "https://arxiv.org/abs/2609.17770" }
+  },
+  {
+    "title": "SpUDD: Superpower Contouring of Unsigned Distance Data",
+    "year": 2026,
+    "authors": ["Ningna Wang", "Xiana Carrera", "Christopher Batty", "Oded Stein", "Silvia Sellán"],
+    "venue": "Preprint",
+    "summary": "",
+    "image": "assets/img/paper-thumbnails/spudd.jpg",
+    "links": { "arxiv": "https://arxiv.org/abs/2604.19568" }
+  },
+  {
+    "title": "VoroUDF: Meshing Unsigned Distance Fields with Voronoi Optimization",
+    "year": 2026,
+    "authors": ["Ningna Wang", "Zilong Wang", "Xiana Carrera", "Xiaohu Guo", "Silvia Sellán"],
+    "venue": "Preprint",
+    "summary": "",
+    "image": "assets/img/paper-thumbnails/voroudf.jpg",
+    "links": { "arxiv": "https://arxiv.org/abs/2602.02907" }
   }
 ]
